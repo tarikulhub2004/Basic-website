@@ -1,0 +1,13 @@
+div{
+    margin: 20px;
+    border: 20px solid tomato;
+    padding: 20px;
+    box-shadow: color(srgb  green blue);
+    border-radius: 10px;
+}
+div{
+    text-align: center;
+}
+p{
+    margin: 0;
+}
